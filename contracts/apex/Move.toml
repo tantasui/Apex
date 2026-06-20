@@ -1,0 +1,11 @@
+[package]
+name = "apex"
+version = "0.1.0"
+edition = "2024.beta"
+
+[dependencies]
+deepbook_predict = { local = "/home/secretly/.move/https___github_com_MystenLabs_deepbookv3_git_predict-testnet-4-16/packages/predict" }
+dusdc = { local = "/home/secretly/.move/https___github_com_MystenLabs_deepbookv3_git_predict-testnet-4-16/packages/dusdc" }
+
+[addresses]
+apex = "0x0"
